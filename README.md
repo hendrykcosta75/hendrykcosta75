@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.gif" alt="Hendryk Costa — AI agents & harness engineering" width="100%" />
+  <img src="assets/banner.webp" alt="Hendryk Costa — AI agents & harness engineering" width="100%" />
 </div>
 
 <div align="center">
@@ -97,9 +97,3 @@ I design, deploy and operate **autonomous AI agents in production**: the harness
     <img alt="contribution snake eating my GitHub contribution grid" src="https://raw.githubusercontent.com/hendrykcosta75/hendrykcosta75/output/snake-dark.svg" width="100%" />
   </picture>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hendrykcosta75&style=for-the-badge&color=a78bfa&label=profile+views" alt="profile views" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:22d3ee&height=120&section=footer" alt="" />
