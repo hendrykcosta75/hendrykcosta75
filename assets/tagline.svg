@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="56" viewBox="0 0 820 56">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font: 600 26px 'JetBrains Mono','Fira Code',Consolas,monospace; }
+    .l { opacity: 0; animation: cycle 12s infinite; }
+    .l2 { animation-delay: 4s; }
+    .l3 { animation-delay: 8s; }
+    @keyframes cycle { 0%{opacity:0} 3%{opacity:1} 30%{opacity:1} 33%{opacity:0} 100%{opacity:0} }
+  </style>
+  <text class="l l1" x="410" y="37" text-anchor="middle" fill="url(#g)">&gt; building AI agents that actually ship_</text>
+  <text class="l l2" x="410" y="37" text-anchor="middle" fill="url(#g)">&gt; harness engineering · MCP · evals_</text>
+  <text class="l l3" x="410" y="37" text-anchor="middle" fill="url(#g)">&gt; backend, cloud &amp; observability_</text>
+</svg>
